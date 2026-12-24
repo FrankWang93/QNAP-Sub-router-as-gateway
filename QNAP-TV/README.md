@@ -1,4 +1,4 @@
-# QNAP 单网口 NAS 电视旁路由部署手册
+# QNAP 单网口 NAS 旁路由部署手册
 
 **实机方案 v1.4** · TS-453B mini / OpenWrt / OpenClash / Sony BRAVIA
 
